@@ -1,0 +1,69 @@
+OPEN EVOLVE DIJKSTRA IMPLEMENTATION PLAN
+
+1.  OBJECTIVE Build a system that automatically improves (evolves)
+    Dijkstra implementations using LLMs.
+
+2.  ARCHITECTURE OVERVIEW LLM generates code → Execute → Evaluate →
+    Mutate → Select best → Repeat
+
+3.  REQUIREMENTS
+
+-   Python 3.9+
+-   OpenAI API Key
+-   Libraries: openai, numpy, networkx (optional)
+
+4.  MODULES
+
+4.1 Test Case Generator - Generate random weighted directed graphs -
+Vary size (5–100 nodes) - Vary density - Random source nodes
+
+4.2 Ground Truth - Use standard Dijkstra with heapq - Ensures
+correctness baseline
+
+4.3 LLM Generator - Input: optional previous code - Output: improved
+Python function - Prompt: - Optimize speed - Reduce overhead - Maintain
+correctness
+
+4.4 Execution Engine - Run generated code using exec() - Capture: -
+Output - Runtime - Errors
+
+4.5 Evaluation Function - Check correctness vs reference - Measure
+runtime - Score: score = 1000 - total_runtime - Penalize: - Errors →
+-1e9 - Wrong answers → -1e6
+
+4.6 Evolution Engine - Initialize population (5 candidates) - Loop: -
+Sort by score - Keep top K (elitism) - Mutate best candidates - Generate
+new candidates - Replace population
+
+5.  LOOP CONFIGURATION
+
+-   Generations: 8–20
+-   Population: 5–10
+-   Mutations per candidate: 2–3
+
+6.  SAFETY (IMPORTANT)
+
+-   Add execution timeout
+-   Prevent infinite loops
+-   Use multiprocessing or subprocess
+
+7.  IMPROVEMENTS
+
+-   Parallel evaluation
+-   Code similarity penalty
+-   Memory usage scoring
+-   Logging each generation
+
+8.  EXTENSIONS
+
+-   Apply to DP problems
+-   Multi-objective optimization (time + memory)
+-   Integrate profiling tools
+
+9.  OUTPUT
+
+-   Best evolved code
+-   Score
+-   Evolution history
+
+END

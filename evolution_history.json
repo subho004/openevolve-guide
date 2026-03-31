@@ -1,0 +1,552 @@
+[
+  [
+    {
+      "score": 665.6137969293013,
+      "info": {
+        "runtime": 0.009913955997035373,
+        "peak_bytes": 1538232,
+        "similarity": 0.0286493860845839
+      }
+    },
+    {
+      "score": 536.0525158284896,
+      "info": {
+        "runtime": 0.00942496000425308,
+        "peak_bytes": 1556408,
+        "similarity": 0.13661740558292282
+      }
+    },
+    {
+      "score": -307.77430725440183,
+      "info": {
+        "runtime": 0.0057067920024564955,
+        "peak_bytes": 367856,
+        "similarity": 1.0
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "Traceback (most recent call last):\n  File \"/Users/subhajithait/Documents/testing/openevolve-test/open_evolve/executor.py\", line 17, in _worker\n    out = ns[\"dijkstra\"](graph, source)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 20, in dijkstra\nAttributeError: 'list' object has no attribute 'items'\n"
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "Traceback (most recent call last):\n  File \"/Users/subhajithait/Documents/testing/openevolve-test/open_evolve/executor.py\", line 17, in _worker\n    out = ns[\"dijkstra\"](graph, source)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 18, in dijkstra\nAttributeError: 'list' object has no attribute 'items'\n"
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "Traceback (most recent call last):\n  File \"/Users/subhajithait/Documents/testing/openevolve-test/open_evolve/executor.py\", line 17, in _worker\n    out = ns[\"dijkstra\"](graph, source)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 19, in dijkstra\nAttributeError: 'list' object has no attribute 'items'\n"
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    }
+  ],
+  [
+    {
+      "score": 665.6124690838988,
+      "info": {
+        "runtime": 0.011810878000687808,
+        "peak_bytes": 1538232,
+        "similarity": 0.0286493860845839
+      }
+    },
+    {
+      "score": 664.0416476386549,
+      "info": {
+        "runtime": 0.011341626006469596,
+        "peak_bytes": 1824152,
+        "similarity": 0.029958677685950414
+      }
+    },
+    {
+      "score": 661.5584312332558,
+      "info": {
+        "runtime": 0.013947334995464189,
+        "peak_bytes": 1815416,
+        "similarity": 0.03202650469353948
+      }
+    },
+    {
+      "score": 536.0507470754909,
+      "info": {
+        "runtime": 0.011951750002481276,
+        "peak_bytes": 1556408,
+        "similarity": 0.13661740558292282
+      }
+    },
+    {
+      "score": 491.3674327720857,
+      "info": {
+        "runtime": 0.010329000986530446,
+        "peak_bytes": 1542096,
+        "similarity": 0.1738544474393531
+      }
+    },
+    {
+      "score": 490.48756304804203,
+      "info": {
+        "runtime": 0.011267002002568915,
+        "peak_bytes": 1545528,
+        "similarity": 0.1745871250421301
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    }
+  ],
+  [
+    {
+      "score": 669.5505099098442,
+      "info": {
+        "runtime": 0.014219543994840933,
+        "peak_bytes": 1869392,
+        "similarity": 0.025366280341132735
+      }
+    },
+    {
+      "score": 668.2596353482619,
+      "info": {
+        "runtime": 0.014647082996816607,
+        "peak_bytes": 1855688,
+        "similarity": 0.02644175974470025
+      }
+    },
+    {
+      "score": 666.4244298872737,
+      "info": {
+        "runtime": 0.013052208989392966,
+        "peak_bytes": 1549536,
+        "similarity": 0.027972027972027972
+      }
+    },
+    {
+      "score": 666.0058858132004,
+      "info": {
+        "runtime": 0.013913123999373056,
+        "peak_bytes": 1855496,
+        "similarity": 0.0283203125
+      }
+    },
+    {
+      "score": 666.0057806375116,
+      "info": {
+        "runtime": 0.014063374983379617,
+        "peak_bytes": 1855496,
+        "similarity": 0.0283203125
+      }
+    },
+    {
+      "score": 665.6121835713969,
+      "info": {
+        "runtime": 0.012218753003253369,
+        "peak_bytes": 1538232,
+        "similarity": 0.0286493860845839
+      }
+    },
+    {
+      "score": 664.0402952974562,
+      "info": {
+        "runtime": 0.013273542004753835,
+        "peak_bytes": 1824152,
+        "similarity": 0.029958677685950414
+      }
+    }
+  ],
+  [
+    {
+      "score": 669.5513733318439,
+      "info": {
+        "runtime": 0.012986083995201625,
+        "peak_bytes": 1869776,
+        "similarity": 0.025366280341132735
+      }
+    },
+    {
+      "score": 669.5485868663426,
+      "info": {
+        "runtime": 0.016966748997219838,
+        "peak_bytes": 1869392,
+        "similarity": 0.025366280341132735
+      }
+    },
+    {
+      "score": 669.0506453896751,
+      "info": {
+        "runtime": 0.013065250008367002,
+        "peak_bytes": 1869632,
+        "similarity": 0.025783507446099134
+      }
+    },
+    {
+      "score": 668.4183615235384,
+      "info": {
+        "runtime": 0.014076416005991632,
+        "peak_bytes": 1862456,
+        "similarity": 0.026309820821047856
+      }
+    },
+    {
+      "score": 668.2608360225619,
+      "info": {
+        "runtime": 0.012931833996844944,
+        "peak_bytes": 1855688,
+        "similarity": 0.02644175974470025
+      }
+    },
+    {
+      "score": 668.0837555895396,
+      "info": {
+        "runtime": 0.016559497998969164,
+        "peak_bytes": 1857464,
+        "similarity": 0.026587210634884253
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    }
+  ],
+  [
+    {
+      "score": 669.8537085802143,
+      "info": {
+        "runtime": 0.014140372990368633,
+        "peak_bytes": 1872440,
+        "similarity": 0.025113660965576965
+      }
+    },
+    {
+      "score": 669.549862964941,
+      "info": {
+        "runtime": 0.015143750999413896,
+        "peak_bytes": 1869776,
+        "similarity": 0.025366280341132735
+      }
+    },
+    {
+      "score": 669.5484378230453,
+      "info": {
+        "runtime": 0.01717966799333226,
+        "peak_bytes": 1869392,
+        "similarity": 0.025366280341132735
+      }
+    },
+    {
+      "score": 668.9386379011038,
+      "info": {
+        "runtime": 0.01532337699609343,
+        "peak_bytes": 1870784,
+        "similarity": 0.025875529779165737
+      }
+    },
+    {
+      "score": 668.7309578232092,
+      "info": {
+        "runtime": 0.013167628003429854,
+        "peak_bytes": 1866896,
+        "similarity": 0.026049854030990343
+      }
+    },
+    {
+      "score": 668.7291976452095,
+      "info": {
+        "runtime": 0.015682168002967956,
+        "peak_bytes": 1865144,
+        "similarity": 0.026049854030990343
+      }
+    },
+    {
+      "score": 665.6291290517029,
+      "info": {
+        "runtime": 0.012835706016630866,
+        "peak_bytes": 1853024,
+        "similarity": 0.02863490496173784
+      }
+    }
+  ],
+  [
+    {
+      "score": 670.7284512699,
+      "info": {
+        "runtime": 0.013441036993754096,
+        "peak_bytes": 2098256,
+        "similarity": 0.024385116670170275
+      }
+    },
+    {
+      "score": 669.8536126494064,
+      "info": {
+        "runtime": 0.014277417001721915,
+        "peak_bytes": 1872440,
+        "similarity": 0.025113660965576965
+      }
+    },
+    {
+      "score": 669.5504538244383,
+      "info": {
+        "runtime": 0.014299666003353195,
+        "peak_bytes": 1869776,
+        "similarity": 0.025366280341132735
+      }
+    },
+    {
+      "score": 669.4845742209445,
+      "info": {
+        "runtime": 0.013114125991705805,
+        "peak_bytes": 1869056,
+        "similarity": 0.02542187157571773
+      }
+    },
+    {
+      "score": 668.9551457671433,
+      "info": {
+        "runtime": 0.011521335996803828,
+        "peak_bytes": 1860416,
+        "similarity": 0.025863991081382386
+      }
+    },
+    {
+      "score": 668.9531082435379,
+      "info": {
+        "runtime": 0.014432084004511125,
+        "peak_bytes": 1862216,
+        "similarity": 0.025863991081382386
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    }
+  ],
+  [
+    {
+      "score": 671.1283274362917,
+      "info": {
+        "runtime": 0.014240329008316621,
+        "peak_bytes": 2128664,
+        "similarity": 0.024051420277835373
+      }
+    },
+    {
+      "score": 669.8537138008081,
+      "info": {
+        "runtime": 0.014132914999208879,
+        "peak_bytes": 1872440,
+        "similarity": 0.025113660965576965
+      }
+    },
+    {
+      "score": 668.9546839722442,
+      "info": {
+        "runtime": 0.012181042995507596,
+        "peak_bytes": 1861808,
+        "similarity": 0.025863991081382386
+      }
+    },
+    {
+      "score": 668.5055330173952,
+      "info": {
+        "runtime": 0.011968374994467013,
+        "peak_bytes": 1863680,
+        "similarity": 0.026238407600090476
+      }
+    },
+    {
+      "score": 666.015258231026,
+      "info": {
+        "runtime": 0.012373871992167551,
+        "peak_bytes": 1853696,
+        "similarity": 0.028313400048816207
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    }
+  ],
+  [
+    {
+      "score": 671.1287195489859,
+      "info": {
+        "runtime": 0.013680168016435346,
+        "peak_bytes": 2128664,
+        "similarity": 0.024051420277835373
+      }
+    },
+    {
+      "score": 669.0578591805645,
+      "info": {
+        "runtime": 0.012582123003085144,
+        "peak_bytes": 1869320,
+        "similarity": 0.025777777777777778
+      }
+    },
+    {
+      "score": 669.0516049167762,
+      "info": {
+        "runtime": 0.011694497006828897,
+        "peak_bytes": 1869584,
+        "similarity": 0.025783507446099134
+      }
+    },
+    {
+      "score": 669.0305784632782,
+      "info": {
+        "runtime": 0.012239205992955249,
+        "peak_bytes": 1864232,
+        "similarity": 0.025800711743772242
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    }
+  ],
+  [
+    {
+      "score": 671.126871845091,
+      "info": {
+        "runtime": 0.01631974500924116,
+        "peak_bytes": 2128664,
+        "similarity": 0.024051420277835373
+      }
+    },
+    {
+      "score": 670.7149802738654,
+      "info": {
+        "runtime": 0.015102538010978606,
+        "peak_bytes": 2090864,
+        "similarity": 0.024395373291272344
+      }
+    },
+    {
+      "score": 669.0583051386681,
+      "info": {
+        "runtime": 0.011945039997954154,
+        "peak_bytes": 1867880,
+        "similarity": 0.025777777777777778
+      }
+    },
+    {
+      "score": 669.0580831784732,
+      "info": {
+        "runtime": 0.012262125990673667,
+        "peak_bytes": 1869320,
+        "similarity": 0.025777777777777778
+      }
+    },
+    {
+      "score": 669.0572215344763,
+      "info": {
+        "runtime": 0.013493045986251673,
+        "peak_bytes": 1867880,
+        "similarity": 0.025777777777777778
+      }
+    },
+    {
+      "score": 669.0569432011648,
+      "info": {
+        "runtime": 0.013890665002691094,
+        "peak_bytes": 1869320,
+        "similarity": 0.025777777777777778
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    }
+  ],
+  [
+    {
+      "score": 671.1281614193956,
+      "info": {
+        "runtime": 0.014477496002655244,
+        "peak_bytes": 2128664,
+        "similarity": 0.024051420277835373
+      }
+    },
+    {
+      "score": 670.716350435675,
+      "info": {
+        "runtime": 0.013145163997251075,
+        "peak_bytes": 2090864,
+        "similarity": 0.024395373291272344
+      }
+    },
+    {
+      "score": 670.2792185319693,
+      "info": {
+        "runtime": 0.012764499992044875,
+        "peak_bytes": 2091056,
+        "similarity": 0.024759871931696906
+      }
+    },
+    {
+      "score": 668.5125794958004,
+      "info": {
+        "runtime": 0.012073873996996554,
+        "peak_bytes": 1863440,
+        "similarity": 0.026232473993668022
+      }
+    },
+    {
+      "score": 668.5113958245047,
+      "info": {
+        "runtime": 0.01376483299100073,
+        "peak_bytes": 1864040,
+        "similarity": 0.026232473993668022
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    },
+    {
+      "score": -1000000000.0,
+      "info": {
+        "error": "timeout after 2.0s"
+      }
+    }
+  ]
+]
